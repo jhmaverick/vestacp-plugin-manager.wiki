@@ -1,5 +1,3 @@
-## PHP functions
-
 PHP functions to assist in creating plugins.
 
 ### Vesta::render
