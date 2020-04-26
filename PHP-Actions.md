@@ -12,7 +12,7 @@
 
 ## Examples
 
-#### Execute action after Vesta define the panel variables
+### Execute action after Vesta define the panel variables
 ```php
 Vesta::add_action('panel_init', function () {
     global $panel, $user;
