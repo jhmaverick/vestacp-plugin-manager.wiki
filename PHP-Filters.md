@@ -1,5 +1,3 @@
-# Filters
-
 * **css:** List of css that will be inserted in the head tag.
 * **js:** List of js that will be inserted in the head tag.
 * **header_menu:** Items that will be inserted in the header by the action "header_menu".
