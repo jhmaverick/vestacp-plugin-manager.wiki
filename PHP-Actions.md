@@ -1,5 +1,3 @@
-# Actions
-
 * **init:** Loaded before display the "header.html".
 * **head:** Loaded at the end of the head tag.
 * **body_class:** Loaded in the body class attr.
