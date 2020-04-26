@@ -1,5 +1,3 @@
-# Plugins structure
-
 * **/vestacp.json** - Information about the plugin.
 * **/bin/** - All files in this directory will be linked to vesta "/usr/local/vesta/bin".
 * **/web/** - A symbolic link will be created to this directory with the plugin name inside "/usr/local/vesta/web/plugin/".
