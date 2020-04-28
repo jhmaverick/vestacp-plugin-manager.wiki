@@ -1,6 +1,6 @@
 ### Menu
 
-* [[Plugin structure]]
+* [[Home]]
 * [[PHP Functions]]
 * [[PHP Actions]]
 * [[PHP Filters]]
